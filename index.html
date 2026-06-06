@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keiko Fujimori vs. Roberto Sánchez — Comparativa · Segunda Vuelta 2026</title>
+<meta name="description" content="Comparativa informativa, neutral y con fuentes de las propuestas, fortalezas y cuestionamientos de Keiko Fujimori y Roberto Sánchez. Segunda vuelta, 7 de junio de 2026.">
+<meta property="og:title" content="Keiko Fujimori vs. Roberto Sánchez — Segunda Vuelta 2026">
+<meta property="og:description" content="Propuestas, fortalezas y cuestionamientos de cada candidato, lado a lado y con fuentes. Decide informado.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#fafafa;
+    --ink:#16181d;
+    --ink-2:#3c4049;
+    --ink-3:#6b7180;
+    --line:#ececec;
+    --line-2:#e2e2e4;
+    --k:#d35400;        /* Fuerza Popular — naranja */
+    --k-soft:#fff4ec;
+    --s:#c0392b;        /* Juntos por el Perú — rojo */
+    --s-soft:#fdf0ef;
+    --pro:#1f7a4d;
+    --con:#9a6212;
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Montserrat',sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    font-weight:400;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .topbar{height:5px;background:linear-gradient(90deg,var(--k) 0 50%,var(--s) 50% 100%)}
+
+  /* ---------- HEADER ---------- */
+  header{padding:56px 0 30px;text-align:center}
+  .eyebrow{
+    font-size:.7rem;letter-spacing:.34em;text-transform:uppercase;font-weight:700;color:var(--ink-3);
+    display:flex;justify-content:center;flex-wrap:wrap;gap:8px 14px;align-items:center;
+  }
+  .eyebrow .dot{width:5px;height:5px;border-radius:50%;background:var(--k);display:inline-block}
+  h1{
+    font-weight:800;font-size:clamp(2.1rem,6.5vw,4.4rem);line-height:1.02;
+    letter-spacing:-.02em;margin:.4em 0 .3em;
+  }
+  h1 .nk{color:var(--k)}
+  h1 .ns{color:var(--s)}
+  h1 .vs{font-weight:400;font-style:italic;color:var(--ink-3);font-size:.4em;display:block;margin:.18em 0;letter-spacing:.04em}
+  .dek{font-size:clamp(1rem,1.6vw,1.16rem);color:var(--ink-2);max-width:64ch;margin:0 auto;font-weight:400}
+  .dek b{font-weight:600;color:var(--ink)}
+
+  /* ---------- CONTEXT STRIP ---------- */
+  .context{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:42px 0 8px;
+  }
+  .context .cell{
+    background:var(--bg-soft);border:1px solid var(--line);border-radius:14px;padding:22px 20px;text-align:center;
+  }
+  .context .num{font-weight:800;font-size:1.7rem;line-height:1;letter-spacing:-.02em}
+  .context .cell:nth-child(1) .num{color:var(--k)}
+  .context .cell:nth-child(2) .num{color:var(--s)}
+  .context .lab{font-size:.72rem;letter-spacing:.06em;color:var(--ink-3);margin-top:9px;text-transform:uppercase;font-weight:600}
+  @media(max-width:680px){.context{grid-template-columns:repeat(2,1fr)}}
+
+  /* ---------- CANDIDATE GRID ---------- */
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:46px 0;align-items:start}
+  @media(max-width:860px){.cards{grid-template-columns:1fr}}
+  .card{
+    background:var(--bg);border:1px solid var(--line-2);border-radius:20px;overflow:hidden;
+    box-shadow:0 22px 50px -34px rgba(20,22,30,.32);display:flex;flex-direction:column;
+  }
+  .card.k{--accent:var(--k);--accent-soft:var(--k-soft)}
+  .card.s{--accent:var(--s);--accent-soft:var(--s-soft)}
+  .card .top{padding:30px 30px 24px;border-top:5px solid var(--accent)}
+  .card .badge{
+    display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);background:var(--accent-soft);padding:7px 14px;border-radius:30px;
+  }
+  .card .name{font-weight:800;font-size:1.95rem;line-height:1.05;margin:16px 0 4px;letter-spacing:-.02em}
+  .card .role{font-size:.86rem;color:var(--ink-3);font-weight:600}
+  .card .bio{font-size:.9rem;color:var(--ink-2);margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+  .card .plan{font-size:.86rem;margin-top:14px;background:var(--accent-soft);border-radius:12px;padding:13px 16px}
+  .card .plan b{color:var(--accent)}
+
+  .sect{padding:0 30px}
+  .sect h3{
+    font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--ink);
+    margin:24px 0 12px;display:flex;align-items:center;gap:10px;
+  }
+  .sect h3::before{content:"";width:20px;height:3px;border-radius:3px;background:var(--accent)}
+  ul{list-style:none}
+  ul.props li{position:relative;padding:9px 0 9px 22px;font-size:.9rem;border-bottom:1px solid var(--line);color:var(--ink-2)}
+  ul.props li b{color:var(--ink);font-weight:600}
+  ul.props li::before{content:"";position:absolute;left:2px;top:16px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  ul.props li:last-child{border-bottom:none}
+
+  .pc{display:grid;grid-template-columns:1fr 1fr;margin-top:22px;border-top:1px solid var(--line)}
+  @media(max-width:520px){.pc{grid-template-columns:1fr}}
+  .pc .col{padding:22px 30px 26px}
+  .pc .col.cons{border-left:1px solid var(--line)}
+  @media(max-width:520px){.pc .col.cons{border-left:none;border-top:1px solid var(--line)}}
+  .pc h4{font-size:.7rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;margin-bottom:13px;display:flex;align-items:center;gap:7px}
+  .pc h4 .ic{width:18px;height:18px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.7rem;color:#fff;font-weight:800}
+  .pc .pros h4{color:var(--pro)} .pc .pros .ic{background:var(--pro)}
+  .pc .cons h4{color:var(--con)} .pc .cons .ic{background:var(--con)}
+  .pc li{position:relative;padding:7px 0 7px 20px;font-size:.86rem;line-height:1.5;color:var(--ink-2)}
+  .pc .pros li::before{content:"";position:absolute;left:3px;top:14px;width:7px;height:7px;border-radius:50%;background:var(--pro)}
+  .pc .cons li::before{content:"";position:absolute;left:3px;top:14px;width:7px;height:7px;border-radius:50%;background:var(--con)}
+
+  /* ---------- THEME TABLE ---------- */
+  .compare{margin:58px 0}
+  .compare h2{font-weight:800;font-size:clamp(1.5rem,3.6vw,2.2rem);letter-spacing:-.02em;text-align:center}
+  .compare .sub{color:var(--ink-3);text-align:center;margin:8px auto 28px;font-size:.95rem;max-width:60ch}
+  .ctable{border:1px solid var(--line-2);border-radius:18px;overflow:hidden;box-shadow:0 22px 50px -38px rgba(20,22,30,.3)}
+  .crow{display:grid;grid-template-columns:140px 1fr 1fr}
+  .crow.head>div{padding:16px 20px;font-weight:700;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:#fff}
+  .crow.head .hk{color:#ffb27a}
+  .crow.head .hs{color:#ff9b8f}
+  .crow:not(.head){border-top:1px solid var(--line)}
+  .crow:not(.head):nth-child(even){background:var(--bg-soft)}
+  .crow>div{padding:18px 20px;font-size:.9rem;color:var(--ink-2);border-left:1px solid var(--line)}
+  .crow>div:first-child{border-left:none}
+  .crow .topic{font-weight:700;color:var(--ink);display:flex;align-items:center}
+  @media(max-width:760px){
+    .crow{grid-template-columns:1fr 1fr}
+    .crow.head{display:none}
+    .crow .topic{grid-column:1/-1;border-bottom:1px solid var(--line);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);padding:11px 20px}
+    .crow .cv-k::before{content:"Keiko F. — ";font-weight:700;color:var(--k)}
+    .crow .cv-s::before{content:"Roberto S. — ";font-weight:700;color:var(--s)}
+  }
+
+  /* ---------- EXPLAINER ---------- */
+  .explainer{margin:54px 0;background:var(--bg-soft);border:1px solid var(--line-2);border-radius:20px;padding:34px 36px}
+  .explainer .tag{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--ink-3)}
+  .explainer h2{font-weight:800;font-size:clamp(1.4rem,3.4vw,2rem);letter-spacing:-.02em;margin:8px 0 4px}
+  .explainer .lead{color:var(--ink-2);font-size:.94rem;max-width:75ch;margin-bottom:22px}
+  .ex-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+  @media(max-width:820px){.ex-grid{grid-template-columns:1fr}}
+  .ex-card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+  .ex-card h3{font-weight:700;font-size:1rem;margin-bottom:8px;display:flex;align-items:baseline;gap:8px}
+  .ex-card h3 .yr{font-size:.7rem;font-weight:600;color:var(--ink-3);letter-spacing:.04em}
+  .ex-card p{font-size:.86rem;color:var(--ink-2);line-height:1.55}
+
+  /* ---------- NOTE + SOURCES ---------- */
+  .note{background:var(--ink);color:#fff;border-radius:20px;padding:36px 38px;margin:52px 0;text-align:center}
+  .note h2{font-weight:800;font-size:clamp(1.3rem,3vw,1.8rem);letter-spacing:-.01em}
+  .note p{font-size:.94rem;color:#c9ccd4;max-width:70ch;margin:12px auto 0;font-weight:400}
+  .note p b{color:#fff;font-weight:600}
+
+  .sources{margin:46px 0 10px}
+  .sources h2{font-weight:800;font-size:1.3rem;margin-bottom:18px;letter-spacing:-.01em}
+  .sources ul{display:grid;grid-template-columns:1fr 1fr;gap:0 36px}
+  @media(max-width:680px){.sources ul{grid-template-columns:1fr}}
+  .sources li{padding:13px 0;border-bottom:1px solid var(--line)}
+  .sources a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.9rem;display:block;transition:color .2s}
+  .sources a:hover{color:var(--s)}
+  .sources .src-tag{display:block;font-size:.7rem;color:var(--ink-3);font-weight:500;text-transform:uppercase;letter-spacing:.05em;margin-top:3px}
+
+  footer{border-top:1px solid var(--line-2);margin-top:34px;padding:30px 0 64px;font-size:.8rem;color:var(--ink-3);text-align:center;font-weight:400}
+  footer b{color:var(--ink-2);font-weight:600}
+
+  .reveal{opacity:0;transform:translateY(16px);animation:rise .65s cubic-bezier(.2,.7,.3,1) forwards}
+  @keyframes rise{to{opacity:1;transform:none}}
+  .d1{animation-delay:.05s}.d2{animation-delay:.13s}.d3{animation-delay:.21s}.d4{animation-delay:.29s}
+  @media(prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="topbar"></div>
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow reveal d1">
+      <span>Elecciones Perú 2026</span><span class="dot"></span>
+      <span>Segunda Vuelta</span><span class="dot"></span>
+      <span>Domingo 7 de junio</span>
+    </div>
+    <h1 class="reveal d2"><span class="nk">Keiko Fujimori</span><span class="vs">frente a</span><span class="ns">Roberto Sánchez</span></h1>
+    <p class="dek reveal d3">Comparativa <b>informativa y neutral</b>, lado a lado: trayectoria, propuestas, fortalezas y cuestionamientos de cada candidatura. No te decimos por quién votar; te damos la información —con sus fuentes— para que <b>decidas tú</b>.</p>
+
+    <div class="context reveal d4">
+      <div class="cell"><div class="num">17,19%</div><div class="lab">Keiko · 1.ª vuelta</div></div>
+      <div class="cell"><div class="num">12,03%</div><div class="lab">Sánchez · 1.ª vuelta</div></div>
+      <div class="cell"><div class="num">29,22%</div><div class="lab">Suma de ambos: el respaldo conjunto más bajo de la historia</div></div>
+      <div class="cell"><div class="num">Empate</div><div class="lab">Técnico en las encuestas previas</div></div>
+    </div>
+  </header>
+
+  <section class="cards">
+
+    <!-- KEIKO -->
+    <article class="card k reveal d1">
+      <div class="top">
+        <span class="badge">Fuerza Popular · Derecha</span>
+        <div class="name">Keiko Fujimori</div>
+        <div class="role">4.ª candidatura presidencial · Plan «Perú con Orden»</div>
+        <div class="bio">Lideresa de Fuerza Popular, el principal partido de la derecha peruana, e hija del expresidente Alberto Fujimori (1990–2000). Llega a su cuarta postulación tras perder las tres segundas vueltas anteriores (2011, 2016 y 2021). La acompañan Luis Galarreta y Miguel Torres como vicepresidentes.</div>
+        <div class="plan"><b>Idea fuerza:</b> mantener y reforzar el modelo económico actual y priorizar el orden público y la seguridad.</div>
+      </div>
+
+      <div class="sect">
+        <h3>Propuestas clave</h3>
+        <ul class="props">
+          <li><b>Seguridad:</b> videovigilancia (C5i) en las 24 regiones, 1.000 patrulleros y 10.000 cámaras, 4 megapenales bajo administración temporal de las FF.AA. y bloqueo de señal móvil en cárceles.</li>
+          <li><b>Economía:</b> continuidad de la economía social de mercado, autonomía del BCR y seguridad jurídica; déficit fiscal al 1% del PBI hacia 2031 y US$5.000–7.000 millones de inversión privada al año.</li>
+          <li><b>Empresas:</b> tributación cero para mype durante sus 3 primeros años de formalización.</li>
+          <li><b>Salud:</b> red nacional de telemedicina e historias clínicas electrónicas integradas (Minsa, EsSalud, FF.AA.).</li>
+          <li><b>Educación:</b> 3.000 colegios nuevos, conectividad rural total y ampliación de PRONABEC.</li>
+        </ul>
+      </div>
+
+      <div class="pc">
+        <div class="col pros">
+          <h4><span class="ic">✓</span>A favor</h4>
+          <ul>
+            <li>Plan de seguridad concreto y detallado, en un país golpeado por la extorsión y los homicidios.</li>
+            <li>Continuidad macroeconómica: defiende la estabilidad, la autonomía del BCR y la seguridad jurídica. Economistas consultados por la prensa estiman que su triunfo elevaría la confianza empresarial y la inversión, por la expectativa de un equipo técnico creíble.</li>
+            <li>Respaldo del sector mype: a días de la elección, 11 gremios de la micro y pequeña empresa anunciaron su apoyo por considerar su plan el mejor para el crecimiento y el empleo formal (aclarando que no implica adhesión partidaria).</li>
+            <li>Medidas pro-formalización concretas: tributación cero a las mype en sus 3 primeros años, reactivación de PromPYME, créditos más accesibles y reforma de la SUNAT y la Sunafil.</li>
+            <li>Experiencia política y un aparato partidario sólido, con presencia parlamentaria; quedó primera en la primera vuelta.</li>
+          </ul>
+        </div>
+        <div class="col cons">
+          <h4><span class="ic">!</span>Cuestionamientos</h4>
+          <ul>
+            <li>Caso «Cócteles» (Odebrecht): procesada por presunto lavado de activos. El Tribunal Constitucional anuló el proceso (oct. 2025) y se archivó en ene. 2026 como «lawfare»; fiscales y procuradores cuestionaron esa decisión. Siempre se declaró inocente.</li>
+            <li>Alto antivoto histórico y rechazo al fujimorismo en parte del electorado.</li>
+            <li>Su mayoría parlamentaria (2016–2019) fue criticada por la confrontación que derivó en inestabilidad.</li>
+            <li>El legado del gobierno de su padre (autogolpe de 1992, DD.HH.) sigue siendo divisivo.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- SÁNCHEZ -->
+    <article class="card s reveal d2">
+      <div class="top">
+        <span class="badge">Juntos por el Perú · Izquierda</span>
+        <div class="name">Roberto Sánchez</div>
+        <div class="role">Congresista 2021–2026 · Exministro de Comercio Exterior y Turismo</div>
+        <div class="bio">Psicólogo nacido en Huaral (1969). Preside Juntos por el Perú desde 2017 y fue ministro durante el gobierno de Pedro Castillo, a quien reivindica: se define como «candidato castillista». Pasó al balotaje articulando una coalición de izquierda y captando el voto rural y del sur.</div>
+        <div class="plan"><b>Idea fuerza:</b> reforma estructural del Estado, mayor participación estatal en la economía y una nueva Constitución.</div>
+      </div>
+
+      <div class="sect">
+        <h3>Propuestas clave</h3>
+        <ul class="props">
+          <li><b>Seguridad:</b> depuración de los altos mandos de la PNP, democratización de ascensos, una Unidad de Inteligencia Financiera y Ciberdelito y fortalecimiento de juntas vecinales.</li>
+          <li><b>Constitución:</b> Asamblea Constituyente para reemplazar la Constitución de 1993 (en su última versión, matizada hacia las vías previstas en la propia Constitución).</li>
+          <li><b>Economía:</b> mayor rol del Estado en sectores estratégicos, revisión de TLC, ingreso a los BRICS y salario mínimo a S/1.500.</li>
+          <li><b>Salud:</b> presupuesto al 8% del PBI, redes integradas y compra centralizada de medicamentos.</li>
+          <li><b>Educación:</b> presupuesto al 6% del PBI, +50% de matrícula en universidades públicas y nombramiento del 90% de docentes.</li>
+        </ul>
+      </div>
+
+      <div class="pc">
+        <div class="col pros">
+          <h4><span class="ic">✓</span>A favor</h4>
+          <ul>
+            <li>Fuerte apuesta por la inversión social (salud al 8% y educación al 6% del PBI), enfocada en cerrar brechas y en el Perú rural.</li>
+            <li>Discurso de reforma frente a un Estado percibido como capturado y corrupto.</li>
+            <li>Logró articular una coalición de cinco fuerzas y un equipo técnico amplio.</li>
+          </ul>
+        </div>
+        <div class="col cons">
+          <h4><span class="ic">!</span>Cuestionamientos</h4>
+          <ul>
+            <li>El 12 de mayo de 2026 firmó un acuerdo con la Fenatep —sindicato cuestionado por sus presuntos vínculos con el Movadef— que compromete impulsar la libertad de «luchadores populares» y el cese de juicios penales. <i>Sánchez lo negó: dijo que su acuerdo no plantea liberar a presos por pertenecer a Sendero o el MRTA y lo calificó de mentira.</i></li>
+            <li>En sus listas al nuevo Congreso figuran Iber Maraví (senador electo, exministro de Castillo) y César Tito Rojas (diputado electo). A Maraví lo vinculan a Sendero atestados policiales de 1980–1981 y testimonios de senderistas detenidos en Ayacucho; nunca fue condenado y niega todo nexo. A Tito Rojas se le sindica como integrante del Movadef. El exjefe de la Dircote Max Anhuamán los señaló públicamente.</li>
+            <li>Reivindica a Pedro Castillo (preso por el intento de golpe de dic. 2022) y promete buscar su liberación. El etnocacerista Antauro Humala (condenado por el «Andahuaylazo») ratificó su respaldo a Sánchez para la segunda vuelta; el candidato ha buscado marcar distancia y Humala afirma que no asumirá ningún cargo.</li>
+            <li>Cambió su plan de gobierno a días de la elección pese a la prohibición; el JNE recordó que solo el plan original inscrito es válido. Una versión llegó a proponer nacionalizar Telefónica y luego se retiró.</li>
+            <li>La Asamblea Constituyente es vista por críticos y mercados como fuente de incertidumbre, y enfrenta una investigación fiscal por presunto fraude en aportes de campaña.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="compare">
+    <h2>Frente a frente, tema por tema</h2>
+    <p class="sub">Dos proyectos de país con enfoques claramente diferenciados sobre el rol del Estado, el mercado y la seguridad.</p>
+    <div class="ctable">
+      <div class="crow head">
+        <div>Tema</div><div class="hk">Keiko Fujimori</div><div class="hs">Roberto Sánchez</div>
+      </div>
+      <div class="crow">
+        <div class="topic">Seguridad</div>
+        <div class="cv-k">Mano dura: videovigilancia, megapenales con apoyo militar y control de fronteras.</div>
+        <div class="cv-s">Reforma institucional: depurar la PNP, inteligencia financiera y juntas vecinales.</div>
+      </div>
+      <div class="crow">
+        <div class="topic">Economía</div>
+        <div class="cv-k">Continuidad del modelo, disciplina fiscal e inversión privada como motor.</div>
+        <div class="cv-s">Mayor rol del Estado, revisión de TLC, ingreso a los BRICS y salario mínimo a S/1.500.</div>
+      </div>
+      <div class="crow">
+        <div class="topic">Constitución</div>
+        <div class="cv-k">Mantiene la Constitución de 1993.</div>
+        <div class="cv-s">Propone una nueva Constitución vía Asamblea Constituyente.</div>
+      </div>
+      <div class="crow">
+        <div class="topic">Salud</div>
+        <div class="cv-k">Modernización tecnológica: telemedicina e historias clínicas integradas.</div>
+        <div class="cv-s">Más gasto público: presupuesto al 8% del PBI y redes integradas.</div>
+      </div>
+      <div class="crow">
+        <div class="topic">Educación</div>
+        <div class="cv-k">Infraestructura: 3.000 colegios y conectividad rural total.</div>
+        <div class="cv-s">Expansión pública: 6% del PBI, más matrícula y nombramiento docente.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="explainer">
+    <div class="tag">Contexto · Para entender los términos</div>
+    <h2>¿Quiénes fueron Sendero Luminoso y el Movadef?</h2>
+    <p class="lead">Estos nombres aparecen arriba. Aquí, una explicación breve y factual para quien no vivió esa época, porque entender de qué se habla es clave para juzgar cualquier acusación o vínculo.</p>
+    <div class="ex-grid">
+      <div class="ex-card">
+        <h3>Sendero Luminoso <span class="yr">1980–2000</span></h3>
+        <p>Organización terrorista de ideología maoísta fundada por Abimael Guzmán («camarada Gonzalo») que inició su lucha armada en 1980. Según la Comisión de la Verdad y Reconciliación (CVR), el conflicto armado interno dejó más de 69.000 muertos y desaparecidos, y Sendero fue responsable de la mayor parte de esas muertes (masacres campesinas, coches bomba como el de la calle Tarata en 1992). Guzmán fue capturado en 1992 y murió en prisión en 2021.</p>
+      </div>
+      <div class="ex-card">
+        <h3>Movadef <span class="yr">desde 2009</span></h3>
+        <p>Movimiento por Amnistía y Derechos Fundamentales, considerado el brazo político de Sendero Luminoso. Busca amnistía para los senderistas presos y adhiere al «pensamiento Gonzalo». Nunca fue inscrito como partido y, en diciembre de 2024, la Corte Suprema lo declaró vinculado a Sendero y dispuso su disolución.</p>
+      </div>
+      <div class="ex-card">
+        <h3>MRTA <span class="yr">1984–1997</span></h3>
+        <p>Movimiento Revolucionario Túpac Amaru, otra organización terrorista de orientación marxista, activa en los años 80 y 90. Es recordada por la toma de la residencia del embajador de Japón en Lima (1996–1997), que terminó con una operación de rescate militar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="note">
+    <h2>Antes de compartir y de votar</h2>
+    <p>Esta página es <b>informativa</b> y no constituye respaldo a ningún candidato ni recomendación de voto. Los resúmenes buscan ser equilibrados, pero ninguno reemplaza la lectura directa: revisa los <b>planes de gobierno oficiales inscritos ante el JNE</b> y contrasta con varias fuentes antes de decidir. Las propuestas pueden haberse ajustado en la recta final de la campaña.</p>
+  </section>
+
+  <section class="sources">
+    <h2>Fuentes</h2>
+    <ul>
+      <li><a href="https://www.infobae.com/peru/2026/06/03/propuestas-de-keiko-fujimori-y-roberto-sanchez-sus-planes-en-seguridad-economia-salud-y-educacion/" target="_blank" rel="noopener">Propuestas en seguridad, economía, salud y educación<span class="src-tag">Infobae · 3 jun 2026</span></a></li>
+      <li><a href="https://elcomercio.pe/ecdata/keiko-fujimori-roberto-sanchez-elecciones-2026-juntos-por-el-peru-fuerza-popular-onpe-jne-rafael-lopez-aliaga-renovacion-popular-noticia/" target="_blank" rel="noopener">¿Quién será el próximo presidente del Perú?<span class="src-tag">El Comercio · jun 2026</span></a></li>
+      <li><a href="https://www.france24.com/es/am%C3%A9rica-latina/20260603-balotaje-en-per%C3%BA-cu%C3%A1les-son-las-propuestas-de-keiko-fujimori-y-de-roberto-s%C3%A1nchez" target="_blank" rel="noopener">Balotaje en Perú: las propuestas de cada candidato<span class="src-tag">France 24 · 3 jun 2026</span></a></li>
+      <li><a href="https://larepublica.pe/politica/2026/05/31/plan-de-gobierno-de-keiko-fujimori-en-las-elecciones-presidenciales-2026-hnews-575853" target="_blank" rel="noopener">Plan de gobierno de Keiko Fujimori<span class="src-tag">La República · 31 may 2026</span></a></li>
+      <li><a href="https://www.infobae.com/peru/2026/06/04/roberto-sanchez-denuncias-entorno-mas-cercano-nuevo-plan-de-gobierno-y-el-peso-de-su-antivoto/" target="_blank" rel="noopener">Roberto Sánchez: denuncias y nuevo plan de gobierno<span class="src-tag">Infobae · 4 jun 2026</span></a></li>
+      <li><a href="https://elcomercio.pe/politica/roberto-sanchez-improvisa-plan-de-gobierno-a-dias-de-la-segunda-vuelta-pero-mantiene-propuestas-radicales-los-peligros-noticia/" target="_blank" rel="noopener">El nuevo plan de Sánchez: alcances y peligros<span class="src-tag">El Comercio · jun 2026</span></a></li>
+      <li><a href="https://ojo-publico.com/5982/es-falso-que-el-tc-absolvio-keiko-fujimori-del-caso-cocteles" target="_blank" rel="noopener">Sobre el caso Cócteles y el fallo del TC<span class="src-tag">Ojo Público · nov 2025</span></a></li>
+      <li><a href="https://peru21.pe/investigacion/movadef-y-roberto-sanchez-acuerdan-excarcelar-presos-por-terrorismo-y-disturbios/" target="_blank" rel="noopener">El acuerdo de Sánchez con la Fenatep (texto y firmantes)<span class="src-tag">Perú21 · jun 2026</span></a></li>
+      <li><a href="https://larepublica.pe/politica/2026/06/05/roberto-sanchez-descarta-dar-libertad-a-encarcelados-por-vinculos-con-sendero-luminoso-o-mrta-eso-es-una-mentira-hnews-205850" target="_blank" rel="noopener">Sánchez rechaza las acusaciones: «Eso es una mentira»<span class="src-tag">La República · 5 jun 2026</span></a></li>
+      <li><a href="https://infomercado.pe/acuerdo-de-roberto-sanchez-con-fenatep-genera-polemica-electoral/" target="_blank" rel="noopener">Disolución del Movadef por la Corte Suprema (dic. 2024) y el acuerdo<span class="src-tag">Infomercado · jun 2026</span></a></li>
+      <li><a href="https://www.rcrperu.com/afirman-que-roberto-sanchez-y-juntos-por-el-peru-tienen-vinculos-con-sendero-luminoso-y-mrta/" target="_blank" rel="noopener">Declaraciones del exjefe de la Dircote Max Anhuamán<span class="src-tag">RCR · 28 may 2026</span></a></li>
+      <li><a href="https://elcomercio.pe/politica/elecciones/elecciones-2026-11-gremios-de-la-micro-y-pequena-empresa-expresan-su-respaldo-a-la-candidatura-de-keiko-fujimori-segunda-vuelta-roberto-sanchez-juntos-por-el-peru-ultimas-noticia/" target="_blank" rel="noopener">11 gremios mype expresan su respaldo a Keiko Fujimori<span class="src-tag">El Comercio · jun 2026</span></a></li>
+      <li><a href="https://www.bloomberglinea.com/latinoamerica/peru/bolsa-dolar-y-riesgo-pais-peru-ve-escenarios-opuestos-si-gana-sanchez-o-fujimori/" target="_blank" rel="noopener">Bolsa, dólar y riesgo país: escenarios según quién gane<span class="src-tag">Bloomberg Línea · jun 2026</span></a></li>
+      <li><a href="https://elcomercio.pe/politica/iber-maravi-los-atentados-terroristas-en-los-que-fue-involucrado-y-el-contexto-en-el-que-ocurrieron-sendero-luminoso-edith-lagos-arturo-morote-ayacucho-noticia/" target="_blank" rel="noopener">Los atestados policiales que involucran a Iber Maraví<span class="src-tag">El Comercio</span></a></li>
+      <li><a href="https://elcomercio.pe/politica/elecciones/antauro-humala-asegura-roberto-sanchez-no-es-ollanta-humala-noticia/" target="_blank" rel="noopener">Antauro Humala ratifica su respaldo a Sánchez<span class="src-tag">El Comercio · 4 jun 2026</span></a></li>
+      <li><a href="https://es.wikipedia.org/wiki/Elecciones_generales_de_Per%C3%BA_de_2026" target="_blank" rel="noopener">Elecciones generales de Perú de 2026<span class="src-tag">Wikipedia</span></a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <b>Comparativa Electoral · Segunda Vuelta Perú 2026.</b> Documento informativo de elaboración independiente, basado en fuentes públicas citadas. Última revisión: 6 de junio de 2026. Verifica siempre la información en los canales oficiales del JNE y la ONPE.
+  </footer>
+
+</div>
+</body>
+</html>
